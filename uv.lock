@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 
 [[package]]
@@ -644,7 +644,7 @@ wheels = [
 
 [[package]]
 name = "pymarkdownlnt"
-version = "0.9.40"
+version = "0.9.43"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "application-file-scanner" },
@@ -653,9 +653,9 @@ dependencies = [
     { name = "py-walk" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/60/ea/a784da505745c5eb19b7b6be62a0cee4c25c42ba72e010413a7ebaa40ca7/pymarkdownlnt-0.9.40.tar.gz", hash = "sha256:9e6b1137b9f4b496da10f838bc30f66e4c182a0bf53d93d3afce65a541ded091", size = 467022, upload-time = "2026-09-13T20:29:33.319Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c1/5f/97c38ae44267e00127458891fd57133989c8b363ab7c0d7a97de3681d107/pymarkdownlnt-0.9.43.tar.gz", hash = "sha256:95c5895dd4f41cfc585e0d675c2bdfc2ab22df6da28c0d2b9371f162f1488414", size = 487149, upload-time = "2026-12-15T01:41:23.575Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/4e/1e/e2d60317291cedff329cfe08dff7d5a2aefe51ef5f336997e1f2e8a08a94/pymarkdownlnt-0.9.40-py3-none-any.whl", hash = "sha256:de92072911fcb1e5476a7d453078d51457329f5e5cfd78c37d29efc363500262", size = 549389, upload-time = "2026-09-13T20:29:31.653Z" },
+    { url = "https://files.pythonhosted.org/packages/fc/fc/d58482c677799db2549414c2bee65ca55f6b6504807808fd4b029f2bfb7f/pymarkdownlnt-0.9.43-py3-none-any.whl", hash = "sha256:6d3e0ca5019b607623787762bcaf131c2dd97a155f7d05753a520016bd2eca33", size = 565184, upload-time = "2026-12-15T01:41:22.454Z" },
 ]
 
 [[package]]
